@@ -1,0 +1,66 @@
+body {
+  max-width: 400px;  
+  margin: auto;
+  border: 1px solid #ccc;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
+header h1 {
+  font-size: 18px;
+}
+
+.search-bar {
+  padding: 10px;
+}
+.search-bar input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #fff;
+  background-color: #ddd;
+}
+
+.course-list {
+  margin: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+.course-list h2 {
+  margin: 0;
+  padding: 10px;
+  font-size: 16px;
+}
+.course {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border-top: 1px solid #ccc;
+}
+
+footer {
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid #ccc;
+  padding: 10px 0;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  max-width: 400px;
+  background: #fff;
+}
+button {
+  background: none;
+  border: none;
+  font-size: 20px;
+}
+.selected {
+    border: 2px solid black;
+    background: white;
+    border-radius: 8px;
+}
